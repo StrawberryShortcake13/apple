@@ -371,6 +371,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   horizontalInput: 0
   forwardInput: 0
+  speed: 0
+  rb: {fileID: 0}
 --- !u!114 &48132313
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -385,6 +387,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   horizontalInput: 0
   forwardInput: 0
+  speed: 0
+  rb: {fileID: 0}
 --- !u!114 &48132314
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -399,6 +403,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   horizontalInput: 0
   forwardInput: 0
+  speed: 0
+  rb: {fileID: 0}
 --- !u!64 &48132315
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -1432,7 +1438,8 @@ Transform:
   m_LocalPosition: {x: 351.1, y: 68.9, z: -67.6}
   m_LocalScale: {x: 120, y: 5, z: 40}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1855266728}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &260549387
@@ -5171,6 +5178,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   horizontalInput: 0
   forwardInput: 0
+  speed: 0
+  rb: {fileID: 0}
 --- !u!114 &1012371679
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5185,6 +5194,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   horizontalInput: 0
   forwardInput: 0
+  speed: 0
+  rb: {fileID: 0}
 --- !u!114 &1012371680
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5199,6 +5210,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   horizontalInput: 0
   forwardInput: 0
+  speed: 0
+  rb: {fileID: 0}
 --- !u!64 &1012371681
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -5765,6 +5778,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   horizontalInput: 0
   forwardInput: 0
+  speed: 0
+  rb: {fileID: 0}
 --- !u!1 &1085490733
 GameObject:
   m_ObjectHideFlags: 0
@@ -10205,6 +10220,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   horizontalInput: 0
   forwardInput: 0
+  speed: 0
+  rb: {fileID: 0}
 --- !u!114 &1682430770
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10219,6 +10236,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   horizontalInput: 0
   forwardInput: 0
+  speed: 0
+  rb: {fileID: 0}
 --- !u!114 &1682430771
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10233,6 +10252,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   horizontalInput: 0
   forwardInput: 0
+  speed: 0
+  rb: {fileID: 0}
 --- !u!1 &1725766963
 GameObject:
   m_ObjectHideFlags: 0
@@ -10607,6 +10628,37 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1855266727
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1855266728}
+  m_Layer: 0
+  m_Name: GameObject
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1855266728
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1855266727}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 255893495}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1857849966
 GameObject:
@@ -11854,6 +11906,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   horizontalInput: 0
   forwardInput: 0
+  speed: 0
+  rb: {fileID: 0}
 --- !u!114 &1988262000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11868,6 +11922,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   horizontalInput: 0
   forwardInput: 0
+  speed: 0
+  rb: {fileID: 0}
 --- !u!65 &1988262001
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -12760,6 +12816,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   horizontalInput: 0
   forwardInput: 0
+  speed: 0
+  rb: {fileID: 0}
 --- !u!65 &2072703895
 BoxCollider:
   m_ObjectHideFlags: 0
